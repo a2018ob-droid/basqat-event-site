@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>باسقات الجزيرة</title>
+<meta name="claude:search" content="صفحة هبوط لباسقات الجزيرة قبل مشاركتها في المعرض الدولي للقهوة والشوكولاتة بالرياض. تبدأ بشعار متحرك على خلفية زيتونية، ثم عد تنازلي بالأيام والساعات والدقائق والثواني فوق فيديو للقهوة والتمور والمحل، ثم فيديو تشويقي قصير للجناح الجديد من خلف ستار، وقسم للمتجر الإلكتروني ومنتجاته، وموقع المعرض وأرقام التواصل وعناوين المحلات. Countdown landing page, coming soon page.">
+<meta name="description" content="باسقات الجزيرة في المعرض الدولي للقهوة والشوكولاتة، من 6 إلى 11 يناير 2027 في ڤنيو بلس بالرياض.">
+<meta name="theme-color" content="#3b3a26">
+<link rel="preload" href="assets/intro-logo.webp" as="image">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" href="assets/alexandria-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Alexandria;font-weight:100 900;font-display:swap;src:url(assets/alexandria-arabic-wght-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:Alexandria;font-weight:100 900;font-display:swap;src:url(assets/alexandria-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2022,U+2026}
+/* ألوان الهوية: زيتوني، برتقالي رملي، كريمي، بني الشوكولاتة */
+:root{color-scheme:dark;--night:#14130c;--olive:#73704d;--olive-deep:#3b3a26;--sand:#d99a57;--cream:#f3eadc;--cocoa:#4a312a;--lav:#b396ad;--ink:#2b2a1b;--gut:max(5vw,18px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--night);color:var(--cream);font:400 17px/1.8 Alexandria,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+body.locked{overflow:hidden}
+img,video,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+h2{font-weight:700;font-size:clamp(30px,4.6vw,52px);line-height:1.3;text-wrap:balance}
+section>.in,footer>.in{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 28px;border-radius:0 18px 0 18px;font:inherit;font-weight:500;text-decoration:none;border:1.5px solid var(--sand);background:var(--sand);color:var(--night);cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.btn:hover{background:var(--cream);border-color:var(--cream)}
+.btn.line{background:transparent;color:var(--cream);border-color:rgb(243 234 220/.5)}
+.btn.line:hover{background:var(--cream);color:var(--night)}
+:focus-visible{outline:3px solid var(--sand);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<style>
+#intro{display:none}
+.js #intro{position:fixed;inset:0;z-index:50;background:#3b3a26;display:grid;place-items:center;overflow:hidden;transition:opacity 1s ease}
+#intro.out{opacity:0;pointer-events:none}
+/* الشعار ثلاث طبقات من صورة واحدة: الخريطة، ثم الاسم العربي، ثم الإنجليزي، ثم لمعة */
+.logo{position:relative;width:min(76vw,620px);aspect-ratio:2479/1319;transition:transform 1s ease}
+.out .logo{transform:scale(1.06)}
+.logo i{position:absolute;inset:0;background:url(assets/intro-logo.webp) center/100% 100% no-repeat;opacity:0}
+.logo .map{clip-path:inset(0 0 48% 0)}
+.logo .ar{clip-path:inset(53% 0 13% 100%)}
+.logo .en{clip-path:inset(88% 0 0 0)}
+.go .map{animation:lmap 1.5s cubic-bezier(.25,.6,.25,1) forwards}
+.go .ar{animation:lar 1.6s cubic-bezier(.45,0,.25,1) .8s forwards}
+.go .en{animation:len 1.1s ease-out 2s forwards}
+.logo .shine{background:linear-gradient(105deg,transparent 42%,rgb(255 255 255/.85) 50%,transparent 58%) 130% 0/260% 100% no-repeat;-webkit-mask:url(assets/intro-logo.webp) center/100% 100% no-repeat;mask:url(assets/intro-logo.webp) center/100% 100% no-repeat}
+.go .shine{animation:lsh 2s ease-in-out 2.9s forwards}
+/* من أوقف الحركة في جهازه يرى الشعار ثابتًا */
+@media(prefers-reduced-motion:reduce){.go .map,.go .ar,.go .en{opacity:1;clip-path:none}.go .map,.go .en,.logo .shine{display:none}}
+@keyframes lmap{from{opacity:0;transform:translateY(7%)}to{opacity:1;transform:none}}
+@keyframes lar{from{opacity:1;clip-path:inset(53% 0 13% 100%)}to{opacity:1;clip-path:inset(53% 0 13% 0)}}
+@keyframes len{from{opacity:0;transform:translateY(3%)}to{opacity:1;transform:none}}
+@keyframes lsh{from{opacity:1;background-position:130% 0}to{opacity:1;background-position:-30% 0}}
+</style>
+<div id="intro"><div class="logo" role="img" aria-label="شعار باسقات الجزيرة"><i class="map"></i><i class="ar"></i><i class="en"></i><i class="shine"></i></div></div>
+
+<style>
+.hero{position:relative;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;padding:26px var(--gut) 34px;isolation:isolate;overflow:hidden}
+.film{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgb(20 19 12/.78),rgb(20 19 12/.5) 34%,rgb(20 19 12/.62) 66%,var(--night))}
+.top{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.top img{width:clamp(118px,13vw,168px)}
+.top nav{display:flex;gap:clamp(16px,3vw,38px);font-size:16px}
+.top nav a{text-decoration:none;padding:10px 0;border-bottom:1.5px solid transparent}
+.top nav a:hover{border-color:var(--sand)}
+.mid{align-self:center;text-align:center;padding-block:36px}
+.mid h1{font-weight:500;font-size:clamp(25px,3.7vw,46px);line-height:1.45;text-wrap:balance}
+.mid>p{margin-top:8px;color:rgb(243 234 220/.86)}
+.count{display:flex;justify-content:center;align-items:flex-start;gap:clamp(8px,2.4vw,36px);margin:clamp(26px,5vh,54px) 0 clamp(26px,5vh,48px)}
+.unit{width:2.35ch;font-size:clamp(47px,12.4vw,168px);line-height:1;text-align:center;font-weight:300}
+.unit b{display:block;font-weight:300;font-variant-numeric:tabular-nums;letter-spacing:-.02em;text-shadow:0 4px 40px rgb(0 0 0/.5)}
+.unit span{display:block;margin-top:14px;font-size:clamp(14px,1.5vw,19px);line-height:1.5;font-weight:400;color:var(--sand)}
+.unit b.tick{animation:tick .5s ease}
+@keyframes tick{from{opacity:.35;transform:translateY(-.06em)}}
+/* الفاصل: نقطتا الشعار المعيّنتان */
+.dots{display:grid;gap:clamp(8px,1.6vw,22px);padding-top:clamp(13px,3.3vw,46px)}
+.dots i{width:clamp(6px,1.15vw,16px);aspect-ratio:1;background:var(--sand);rotate:45deg}
+.act{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.when{display:flex;flex-wrap:wrap;justify-content:center;text-align:center;font-size:16px}
+.ended .count{display:none}
+.js .hero .top,.js .hero .mid,.js .hero .when{opacity:0;transform:translateY(18px)}
+.js .ready .hero .top,.js .ready .hero .mid,.js .ready .hero .when{opacity:1;transform:none;transition:opacity .7s ease .1s,transform .7s ease .1s}
+@media(max-width:560px){.top nav a:first-child{display:none}.act .btn{flex:1 1 100%}}
+@media(max-height:480px) and (orientation:landscape){.hero{padding-block:14px 10px}.top img{width:96px}.mid{padding-block:4px}.mid h1{font-size:22px}.mid>p{margin-top:0;font-size:15px}.count{margin:12px 0 14px}.unit{font-size:66px}.unit span{margin-top:4px;font-size:14px}.dots{padding-top:18px;gap:10px}.dots i{width:8px}.hero .btn{min-height:46px;padding-block:6px}}
+</style>
+<header class="hero" id="top">
+  <video class="film" id="filmV" src="assets/hero.mp4" poster="assets/hero-poster.jpg" muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+  <div class="top">
+    <a href="#top"><img src="assets/logo-light.png" width="900" height="479" alt="باسقات الجزيرة"></a>
+    <nav aria-label="أقسام الصفحة"><a href="#booth">جناحنا</a><a href="#place">الموقع</a><a href="#contact">تواصل</a></nav>
+  </div>
+  <div class="mid">
+    <h1>نلتقي في المعرض الدولي للقهوة والشوكولاتة</h1>
+    <p id="state">نكشف الستار عن جناحنا الجديد بعد</p>
+    <div class="count" role="timer" aria-label="العد التنازلي لكشف الستار عن الجناح">
+      <div class="unit"><b id="d">00</b><span>يوم</span></div><div class="dots" aria-hidden="true"><i></i><i></i></div>
+      <div class="unit"><b id="h">00</b><span>ساعة</span></div><div class="dots" aria-hidden="true"><i></i><i></i></div>
+      <div class="unit"><b id="m">00</b><span>دقيقة</span></div><div class="dots" aria-hidden="true"><i></i><i></i></div>
+      <div class="unit"><b id="s">00</b><span>ثانية</span></div>
+    </div>
+    <div class="act">
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=24.863261%2C46.712615" target="_blank" rel="noopener">موقع المعرض على الخريطة</a>
+      <a class="btn line" href="https://candcexpo.com.sa/ticket" target="_blank" rel="noopener">احجز تذكرتك</a>
+    </div>
+  </div>
+  <div class="when"><span>الأربعاء 6 يناير 2027، الساعة 4:00 عصرًا</span></div>
+</header>
+
+<style>
+.booth{background:var(--olive-deep);padding:clamp(48px,6vw,88px) var(--gut);overflow:hidden}
+.booth .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);align-items:center}
+.booth p{margin-top:18px;max-width:44ch;color:rgb(243 234 220/.88)}
+.booth .btn{margin-top:30px}
+.tease{margin:0;border-radius:0 64px 0 64px;overflow:hidden;background:#2c2b1c;box-shadow:0 30px 70px rgb(0 0 0/.38)}
+.tease video{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+@media(max-width:820px){.booth .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="booth" id="booth">
+  <div class="in">
+    <div>
+      <h2>جناحنا الجديد ما زال تحت الستار</h2>
+      <p>هذه لمحات خاطفة من التصميم فقط. الباقي نكشفه لكم يوم الأربعاء 6 يناير، الساعة 4 عصرًا.</p>
+      <a class="btn" href="https://www.instagram.com/basqataljazeera1" target="_blank" rel="noopener">تابعنا على إنستغرام</a>
+    </div>
+    <figure class="tease">
+      <video id="boothV" src="assets/booth.mp4" poster="assets/booth-poster.jpg" width="960" height="720" muted loop playsinline preload="metadata" aria-label="لقطات تشويقية خاطفة من تصميم الجناح الجديد، جزء من كل لقطة محجوب"></video>
+    </figure>
+  </div>
+</section>
+
+<style>
+.goods{background:var(--cream);color:var(--ink);padding:0 var(--gut) clamp(56px,8vw,110px)}
+.pitch{position:relative;min-height:min(86svh,820px);display:grid;place-content:center;justify-items:center;text-align:center;margin-inline:calc(-1*var(--gut));padding:70px var(--gut);overflow:hidden}
+.pitch h2{position:relative;font-size:clamp(40px,8vw,112px);line-height:1.28;max-width:12ch}
+.pitch h2 span{display:block;overflow:hidden;padding-bottom:.42em;margin-bottom:-.42em}
+.pitch h2 i{display:block;font-style:normal}
+.pitch p{position:relative;margin:18px 0 32px;font-size:clamp(17px,1.7vw,22px);max-width:36ch}
+.pitch .btn{position:relative;overflow:hidden;min-height:66px;padding:14px 46px;font-size:clamp(19px,1.8vw,23px);background:var(--cocoa);border-color:var(--cocoa);color:var(--cream)}
+.pitch .btn:hover{background:var(--olive);border-color:var(--olive)}
+.pitch .btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgb(255 255 255/.3) 50%,transparent 60%);transform:translateX(100%);animation:gleam 4.5s ease-in-out 2.4s infinite}
+@keyframes gleam{0%{transform:translateX(100%)}28%,100%{transform:translateX(-100%)}}
+.pitch svg{position:absolute;translate:-50% -50%;rotate:var(--a);overflow:visible}
+.range h3{font-size:clamp(25px,3.2vw,40px);line-height:1.4;font-weight:700;margin-bottom:clamp(20px,2.6vw,34px)}
+.tiles{list-style:none;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(10px,1.5vw,20px)}
+.tiles li{grid-column:span 5;height:clamp(230px,31vw,400px)}.tiles .big{grid-column:span 7}
+.tiles a{position:relative;display:block;height:100%;overflow:hidden;border-radius:0 44px 0 44px;color:var(--cream);text-decoration:none;background:var(--cocoa)}
+.tiles img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.tiles a:hover img{transform:scale(1.06)}
+.tiles a::after{content:"";position:absolute;inset:48% 0 0;background:linear-gradient(transparent,rgb(43 28 22/.86))}
+.tiles span{position:absolute;z-index:1;inset:auto 0 0;padding:clamp(14px,2vw,28px);font-size:clamp(14px,1.3vw,17px);line-height:1.6}
+.tiles b{display:block;font-size:clamp(20px,2.5vw,34px);line-height:1.4;font-weight:700}
+.goods .choco img{object-position:50% 40%}
+@media(max-width:700px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tiles li{grid-column:span 1;height:54vw}.tiles .big,.tiles .baked{grid-column:span 2;height:62vw}.tiles a{border-radius:0 30px 0 30px}}
+/* الظهور المتدرج: العنوان، ثم الزر، ثم المنتجات واحدًا بعد الآخر مع التمرير */
+.js .pitch h2 i{transform:translateY(140%)}
+.js .pitch p,.js .pitch .btn{opacity:0;transform:translateY(26px)}
+.js .pitch svg{opacity:0;transform:scale(.2) rotate(-50deg)}
+.js .pitch.on h2 i{transform:none;transition:transform 1.1s cubic-bezier(.2,.75,.2,1) calc(var(--l)*.22s)}
+.js .pitch.on p{opacity:1;transform:none;transition:opacity .9s ease .75s,transform .9s ease .75s}
+.js .pitch.on .btn{opacity:1;transform:none;transition:opacity .9s ease 1.1s,transform .9s ease 1.1s,background .25s,border-color .25s}
+.js .pitch.on svg{opacity:1;transform:none;transition:opacity .7s ease calc(.5s + var(--i)*.13s),transform 1.1s cubic-bezier(.2,1.3,.4,1) calc(.5s + var(--i)*.13s)}
+.js .range h3{opacity:0;transform:translateY(24px)}.js .range h3.on{opacity:1;transform:none;transition:opacity .8s ease,transform .8s ease}
+.js .tiles li:not(.on) a{clip-path:inset(100% 0 0 0)}.js .tiles li:not(.on) img{transform:scale(1.3)}
+.js .tiles li:not(.on) span{opacity:0;transform:translateY(22px)}
+.tiles li.on a{clip-path:inset(0);transition:clip-path 1.1s cubic-bezier(.6,0,.15,1)}
+.tiles li.sm.on a,.tiles li.sm.on img{transition-delay:.12s}
+.tiles li.on span{transition:opacity .8s ease .65s,transform .8s ease .65s}
+@media(prefers-reduced-motion:reduce){.pitch .btn::after{display:none}}
+</style>
+<section class="goods" id="shop">
+  <div class="pitch" data-r>
+    <div aria-hidden="true"><svg style="left:7%;top:20%;width:clamp(63px,10.4vw,150px);--i:0;--a:-10deg;color:var(--lav)" viewBox="-170 -135 340 305"><use href="#crown" fill="currentColor" x="-170" y="-135" width="340" height="305"/></svg><svg style="left:17%;top:66%;width:clamp(36px,6.0vw,86px);--i:1;--a:8deg;color:var(--sand)" viewBox="-170 -135 340 305"><use href="#crown" fill="currentColor" x="-170" y="-135" width="340" height="305"/></svg><svg style="left:4%;top:82%;width:clamp(29px,4.9vw,70px);--i:2;--a:12deg;color:var(--cocoa)" viewBox="-170 -135 340 305"><use href="#crown" fill="currentColor" x="-170" y="-135" width="340" height="305"/></svg><svg style="left:27%;top:12%;width:clamp(24px,4.0vw,58px);--i:3;--a:-6deg;color:var(--cocoa)" viewBox="-170 -135 340 305"><use href="#crown" fill="currentColor" x="-170" y="-135" width="340" height="305"/></svg><svg style="left:90%;top:18%;width:clamp(50px,8.3vw,120px);--i:4;--a:10deg;color:var(--sand)" viewBox="-170 -135 340 305"><use href="#crown" fill="currentColor" x="-170" y="-135" width="340" height="305"/></svg><svg style="left:81%;top:72%;width:clamp(63px,10.4vw,150px);--i:5;--a:-8deg;color:var(--lav)" viewBox="-170 -135 340 305"><use href="#crown" fill="currentColor" x="-170" y="-135" width="340" height="305"/></svg><svg style="left:95%;top:62%;width:clamp(27px,4.4vw,64px);--i:6;--a:6deg;color:var(--cocoa)" viewBox="-170 -135 340 305"><use href="#crown" fill="currentColor" x="-170" y="-135" width="340" height="305"/></svg><svg style="left:72%;top:10%;width:clamp(27px,4.4vw,64px);--i:7;--a:12deg;color:var(--lav)" viewBox="-170 -135 340 305"><use href="#crown" fill="currentColor" x="-170" y="-135" width="340" height="305"/></svg></div>
+    <h2><span><i style="--l:0">تسوّق من</i></span><span><i style="--l:1">متجرنا الإلكتروني</i></span></h2>
+    <p>تمور ومخبوزات وشوكولاتة وقهوة سعودية، ونشحن لجميع مناطق المملكة.</p>
+    <a class="btn" href="https://basiqataljazira.com/ar" target="_blank" rel="noopener">ادخل المتجر</a>
+  </div>
+  <div class="in range">
+    <h3 data-r>اخترناها بعناية لتقدّمها بفخر</h3>
+    <ul class="tiles">
+      <li class="big tray" data-r><a href="https://basiqataljazira.com/ar/-/c368180796" target="_blank" rel="noopener"><img src="assets/tray.jpg" alt="صينية تمور محشية بالفستق والمكسرات والشوكولاتة"><span><b>تمور محشية</b>بالفستق والمكسرات والشوكولاتة</span></a></li>
+      <li class="sm coffee" data-r><a href="https://basiqataljazira.com/ar/-/c551450472" target="_blank" rel="noopener"><img src="assets/coffee.jpg" alt="دلة ذهبية وفنجان قهوة سعودية مع حبوب البن والهيل"><span><b>قهوة سعودية</b>بن مطحون وهيل</span></a></li>
+      <li class="sm choco" data-r><a href="https://basiqataljazira.com/ar/-/c1544539023" target="_blank" rel="noopener"><img src="assets/choco.jpg" alt="صينية ذهبية مرصوصة بالشوكولاتة"><span><b>شوكولاتة فاخرة</b>شوكولاتة بلجيكية ودراجيه</span></a></li>
+      <li class="big dates" data-r><a href="https://basiqataljazira.com/ar/-/c1024756910" target="_blank" rel="noopener"><img src="assets/dates.jpg" alt="تمر مكنوز في وعاء زجاجي مع فنجان قهوة"><span><b>تمور فاخرة</b>مكنوز ونثر وضميد</span></a></li>
+      <li class="big packs" data-r><a href="https://basiqataljazira.com/ar/-/c1702883205" target="_blank" rel="noopener"><img src="assets/packs.jpg" alt="علب كليجا وتمر ضميد من باسقات الجزيرة"><span><b>عروض البكجات</b>تمر وكليجا في بكج واحد</span></a></li>
+      <li class="sm baked" data-r><a href="https://basiqataljazira.com/ar/-/c1590512743" target="_blank" rel="noopener"><img src="assets/baked.jpg" alt="صينية مخبوزات سعودية مع فنجان شاي"><span><b>مخبوزات سعودية</b>كليجا ومعمول وكوكيز</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.place{background:var(--cocoa);padding:clamp(56px,8vw,110px) var(--gut)}
+.place .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(30px,6vw,90px);align-items:end}
+.date{margin-top:26px;font-weight:300;font-size:clamp(64px,13vw,176px);line-height:1;white-space:nowrap;color:var(--sand)}
+.date+p{font-size:clamp(22px,3vw,36px);line-height:1.5}
+.place dl{border-top:1px solid rgb(243 234 220/.28)}
+.place dl div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid rgb(243 234 220/.28)}
+.place dt{color:var(--sand)}
+.place .act{justify-content:flex-start;margin-top:28px}
+@media(max-width:820px){.place .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="place" id="place">
+  <div class="in">
+    <div>
+      <h2>موعد المعرض وموقعه</h2>
+      <p class="date"><bdi>6</bdi> – <bdi>11</bdi></p>
+      <p>يناير 2027، الأربعاء إلى الإثنين</p>
+    </div>
+    <div>
+      <dl>
+        <div><dt>المكان</dt><dd>ڤنيو بلس، جامعة الأميرة نورة، الرياض</dd></div>
+        <div><dt>الأوقات</dt><dd>من 2:00 ظهرًا إلى 12:00 منتصف الليل</dd></div>
+        <div><dt>الدخول</dt><dd>للجميع، بتذكرة</dd></div>
+      </dl>
+      <div class="act">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=24.863261%2C46.712615" target="_blank" rel="noopener">افتح الخريطة</a>
+        <a class="btn line" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D8%A8%D8%A7%D8%B3%D9%82%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9%20%D9%88%D8%A7%D9%84%D8%B4%D9%88%D9%83%D9%88%D9%84%D8%A7%D8%AA%D8%A9&dates=20270106T130000Z/20270106T210000Z&location=24.863261,46.712615" target="_blank" rel="noopener">أضف الموعد لتقويمك</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--lav);color:var(--cocoa)}
+.grove{background:var(--cocoa);overflow:hidden;margin-bottom:-1px}
+.grove svg{width:100%;height:clamp(250px,40vw,560px)}
+.sway{transform-origin:0 0;animation:sway 6s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.contact>.in{max-width:1240px;margin-inline:auto;padding:clamp(20px,3vw,40px) 0 clamp(50px,6vw,90px);width:calc(100% - 2*var(--gut))}
+.card{margin-top:26px;padding:clamp(24px,3.6vw,52px);border-radius:0 48px 0 48px;background:var(--cocoa);color:var(--cream)}
+.card h3{font-size:clamp(22px,2.3vw,30px);line-height:1.5;font-weight:700}
+.ours{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:18px}
+.ours .line{padding:16px 0;border-top:1px solid rgb(243 234 220/.3)}
+.ours .line span,.shop p{display:block;font-size:16px;line-height:1.7}
+.num{display:inline-block;font-size:clamp(25px,2.9vw,38px);line-height:1.5;font-weight:300;text-decoration:none;direction:ltr;white-space:nowrap}
+.num:hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:8px}
+.shop{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;align-items:center;padding:16px 0;border-top:1px solid rgb(243 234 220/.3)}
+.shop h4{margin:0;font-size:20px;line-height:1.6;font-weight:500}
+.pin{display:grid;justify-items:center;gap:4px;padding:12px 14px 9px;min-width:88px;border-radius:0 18px 0 18px;background:var(--cream);color:var(--ink);text-decoration:none;font-size:14px;line-height:1.5;font-weight:500;transition:background .25s}
+.pin:hover{background:var(--lav)}
+.pin svg{width:30px;height:30px;fill:#8d6b86}.pin:hover svg{fill:var(--ink)}
+.more{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:18px;padding-top:14px;border-top:1px solid rgb(243 234 220/.3);list-style:none;font-size:16px}
+.more a{display:inline-block;padding:8px 0;text-underline-offset:6px;overflow-wrap:anywhere}
+.card.x{background:var(--cream);color:var(--cocoa)}
+.card.x .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 30px}
+.card.x .more{border-color:rgb(43 42 27/.22)}
+.card.x .btn{background:var(--cocoa);border-color:var(--cocoa);color:var(--cream)}.card.x .btn:hover{background:var(--olive);border-color:var(--olive)}
+footer{padding:0 var(--gut) 40px;font-size:15px;background:var(--lav);color:var(--cocoa)}
+.contact :focus-visible{outline-color:currentColor}
+@media(max-width:760px){.ours{grid-template-columns:minmax(0,1fr);gap:0}}
+</style>
+<section class="contact" id="contact">
+  <div class="grove">
+    <svg viewBox="0 0 1440 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="زخارف سعف النخيل من هوية باسقات الجزيرة باللون الخزامي">
+      <symbol id="crown" viewBox="-170 -135 340 305" overflow="visible"><path d="M-9-35Q-30-85 0-131 30-85 10-35ZM-10-35L10-35 35-6 66 30 8 36-8 36-66 30-35-6ZM10-35Q54-83 112-83L35-6ZM35-6Q110-22 166 30L66 30ZM66 30Q138 82 138 165L8 36ZM-10-35Q-54-83-112-83L-35-6ZM-35-6Q-110-22-166 30L-66 30ZM-66 30Q-138 82-138 165L-8 36Z"/></symbol>
+      <path d="M0 70H240C400 70 480 8 720 8S1040 70 1200 70H1440V560H0Z" fill="#b396ad"/>
+      <path d="M0 90H240C400 90 480 28 720 28S1040 90 1200 90H1440V560H0Z" fill="#f3eadc"/>
+      <g transform="translate(720 235) rotate(0) scale(0.64)" fill="#b396ad"><use class="sway" style="animation-delay:-0.0s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(522 252) rotate(-8) scale(0.38)" fill="#4a312a"><use class="sway" style="animation-delay:-0.9s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(430 176) rotate(10) scale(0.2)" fill="#cdb8c8"><use class="sway" style="animation-delay:-1.8s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(612 152) rotate(-6) scale(0.19)" fill="#d99a57"><use class="sway" style="animation-delay:-2.7s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(862 162) rotate(8) scale(0.24)" fill="#b396ad"><use class="sway" style="animation-delay:-3.6s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(936 272) rotate(6) scale(0.42)" fill="#b396ad"><use class="sway" style="animation-delay:-4.5s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(1062 186) rotate(-10) scale(0.27)" fill="#4a312a"><use class="sway" style="animation-delay:-5.4s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(1046 340) rotate(8) scale(0.2)" fill="#cdb8c8"><use class="sway" style="animation-delay:-6.3s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(596 366) rotate(12) scale(0.19)" fill="#b396ad"><use class="sway" style="animation-delay:-7.2s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(846 362) rotate(-8) scale(0.17)" fill="#4a312a"><use class="sway" style="animation-delay:-8.1s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(378 330) rotate(7) scale(0.35)" fill="#b396ad"><use class="sway" style="animation-delay:-9.0s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(246 208) rotate(-6) scale(0.44)" fill="#b396ad"><use class="sway" style="animation-delay:-9.9s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(128 312) rotate(8) scale(0.28)" fill="#cdb8c8"><use class="sway" style="animation-delay:-10.8s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(104 176) rotate(-8) scale(0.16)" fill="#d99a57"><use class="sway" style="animation-delay:-11.7s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(252 392) rotate(-10) scale(0.2)" fill="#4a312a"><use class="sway" style="animation-delay:-12.6s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(1196 312) rotate(-6) scale(0.44)" fill="#b396ad"><use class="sway" style="animation-delay:-13.5s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(1296 186) rotate(8) scale(0.3)" fill="#cdb8c8"><use class="sway" style="animation-delay:-14.4s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(1372 322) rotate(-8) scale(0.26)" fill="#b396ad"><use class="sway" style="animation-delay:-15.3s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(1178 152) rotate(6) scale(0.14)" fill="#d99a57"><use class="sway" style="animation-delay:-16.2s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(50 404) rotate(6) scale(0.2)" fill="#b396ad"><use class="sway" style="animation-delay:-17.1s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(1326 424) rotate(10) scale(0.17)" fill="#4a312a"><use class="sway" style="animation-delay:-18.0s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(482 392) rotate(-6) scale(0.14)" fill="#d99a57"><use class="sway" style="animation-delay:-18.9s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(966 398) rotate(8) scale(0.13)" fill="#d99a57"><use class="sway" style="animation-delay:-19.8s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(18 232) rotate(-12) scale(0.18)" fill="#b396ad"><use class="sway" style="animation-delay:-20.7s" href="#crown" x="-170" y="-135" width="340" height="305"/></g><g transform="translate(1426 212) rotate(10) scale(0.17)" fill="#d99a57"><use class="sway" style="animation-delay:-21.6s" href="#crown" x="-170" y="-135" width="340" height="305"/></g>
+      <path d="M0 508H240C400 508 480 424 720 424S1040 508 1200 508H1440V561H0Z" fill="#b396ad"/>
+    </svg>
+  </div>
+  <div class="in">
+    <h2>تواصل معنا</h2>
+    <div class="card">
+      <h3>باسقات الجزيرة</h3>
+      <div class="ours">
+        <div>
+          <div class="line"><span>خدمة العملاء، واتساب</span><a class="num" href="https://wa.me/966555939321" target="_blank" rel="noopener">055 593 9321</a></div>
+          <div class="line"><span>إدارة العلاقات العامة</span><a class="num" href="tel:+966555697136">055 569 7136</a></div>
+        </div>
+        <div>
+          <div class="shop"><div><h4>محل الرياض</h4><p>الدائري الشرقي، بجوار جامع الراجحي</p><a class="num" href="tel:+966114714842">011 471 4842</a></div>
+            <a class="pin" href="https://www.google.com/maps/search/?api=1&query=24.6754136%2C46.7796179&query_place_id=ChIJibWjHvsGLz4RwjsNjPYfeIw" target="_blank" rel="noopener" aria-label="خريطة محل الرياض"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7.5 7.5 0 0 0-7.5 7.5C4.500 15 12 22 12 22s7.500-7 7.500-12.500A7.500 7.500 0 0 0 12 2Zm0 10.300a2.800 2.800 0 1 1 0-5.600 2.800 2.800 0 0 1 0 5.600Z"/></svg>الخريطة</a></div>
+          <div class="shop"><div><h4>محل بريدة</h4><p>طريق الملك سلمان</p><a class="num" href="tel:+966571218888">057 121 8888</a></div>
+            <a class="pin" href="https://www.google.com/maps/search/?api=1&query=26.339711%2C43.9317486&query_place_id=ChIJZ_m6b7H9gRURkRWAs2zimZw" target="_blank" rel="noopener" aria-label="خريطة محل بريدة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7.5 7.5 0 0 0-7.5 7.5C4.500 15 12 22 12 22s7.500-7 7.500-12.500A7.500 7.500 0 0 0 12 2Zm0 10.300a2.800 2.800 0 1 1 0-5.600 2.800 2.800 0 0 1 0 5.600Z"/></svg>الخريطة</a></div>
+        </div>
+      </div>
+      <ul class="more">
+        <li><a href="mailto:basqataljazeera1@gmail.com">basqataljazeera1@gmail.com</a></li>
+        <li><a href="https://www.instagram.com/basqataljazeera1" target="_blank" rel="noopener">إنستغرام</a></li>
+        <li><a href="https://www.tiktok.com/@basqataljazeera1" target="_blank" rel="noopener">تيك توك</a></li>
+        <li><a href="https://www.snapchat.com/add/basqataljazeera" target="_blank" rel="noopener">سناب شات</a></li>
+        <li><a href="https://x.com/basqataljazeera" target="_blank" rel="noopener">إكس</a></li>
+      </ul>
+    </div>
+    <div class="card x">
+      <div class="row"><div><h3>خدمة عملاء المعرض</h3><a class="num" href="tel:+966594231640">059 423 1640</a></div><a class="btn" href="https://wa.me/966594231640" target="_blank" rel="noopener">واتساب المعرض</a></div>
+      <ul class="more">
+        <li><a href="mailto:info@candcexpo.com.sa">info@candcexpo.com.sa</a></li>
+        <li><a href="https://candcexpo.com.sa/" target="_blank" rel="noopener">موقع المعرض</a></li>
+        <li><a href="https://instagram.com/candcexpo" target="_blank" rel="noopener">إنستغرام</a></li>
+        <li><a href="https://x.com/candcexpo" target="_blank" rel="noopener">إكس</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<footer><div class="in">© باسقات الجزيرة. جميع الحقوق محفوظة.</div></footer>
+
+<script>
+{
+  /* موعد كشف الستار ونهاية المعرض بتوقيت الرياض: غيّرها من هنا */
+  const OPEN = Date.parse('2027-01-06T16:00:00+03:00'), CLOSE = Date.parse('2027-01-12T00:00:00+03:00');
+  const $ = id => document.getElementById(id), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+  const put = (id, n) => { const e = $(id), v = String(n).padStart(2, '0'); if (e.textContent !== v) { e.textContent = v; e.classList.remove('tick'); void e.offsetWidth; e.classList.add('tick'); } };
+  const draw = () => {
+    const now = Date.now();
+    if (now >= OPEN) {
+      document.body.classList.add('ended');
+      $('state').textContent = now < CLOSE ? 'انكشف الستار، ننتظركم في جناحنا الآن' : 'انتهى المعرض، شكرًا لكل من زارنا';
+      return;
+    }
+    const s = Math.ceil((OPEN - now) / 1000);
+    put('d', Math.floor(s / 86400)); put('h', Math.floor(s / 3600) % 24); put('m', Math.floor(s / 60) % 60); put('s', s % 60);
+  };
+  draw(); setInterval(draw, 1000);
+
+  /* فيديو الخلفية */
+  const film = $('filmV');
+
+  /* ظهور قسم المتجر تدريجيًا */
+  const parts = document.querySelectorAll('[data-r]');
+  if (calm || !('IntersectionObserver' in window)) parts.forEach(e => e.classList.add('on'));
+  else {
+    const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); seen.unobserve(e.target); } }), { threshold: .28 });
+    parts.forEach(e => seen.observe(e));
+  }
+
+  /* فيديو الجناح: يبدأ من الستار كل مرة يصل إليه الزائر */
+  const bv = $('boothV');
+  if (!calm && 'IntersectionObserver' in window) new IntersectionObserver(([e]) => {
+    if (e.isIntersecting) { bv.currentTime = 0; bv.play().catch(() => {}); } else bv.pause();
+  }, { threshold: .35 }).observe(bv);
+
+  /* المقدمة: حركة الشعار ثم الصفحة */
+  /* تبدأ الصفحة من الأعلى دائمًا، حتى بعد التحديث أو من رابط ينتهي بـ # */
+  const top0 = () => scrollTo({ top: 0, behavior: 'instant' });
+  try { history.scrollRestoration = 'manual'; if (location.hash) history.replaceState(null, '', location.pathname + location.search); } catch {}
+  top0(); addEventListener('load', top0, { once: true });
+  for (const a of document.querySelectorAll('a[href^="#"]')) a.addEventListener('click', e => {
+    e.preventDefault(); $(a.getAttribute('href').slice(1)).scrollIntoView();
+  });
+
+  const intro = $('intro'); let done = false;
+  const reveal = () => {
+    if (done) return; done = true;
+    top0(); intro.classList.add('out'); document.body.classList.remove('locked'); document.body.classList.add('ready');
+    if (!calm) film.play().catch(() => {});
+    setTimeout(() => intro.remove(), 1100);
+  };
+  {
+    document.body.classList.add('locked');
+    const start = () => { if (intro.classList.contains('go')) return; intro.classList.add('go'); setTimeout(reveal, calm ? 2200 : 5400); };
+    const pic = new Image(); pic.src = 'assets/intro-logo.webp';
+    pic.decode().then(start, reveal); setTimeout(start, 2500);
+    intro.addEventListener('click', reveal); addEventListener('keydown', e => { if (e.key === 'Escape') reveal(); });
+  }
+}
+</script>
+</body>
+</html>
